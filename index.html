@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <title>Vape Zone | 18+</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      background: #0f0f0f;
+      color: #fff;
+    }
+
+    header {
+      padding: 40px;
+      text-align: center;
+      background: linear-gradient(135deg, #1f1f1f, #111);
+    }
+
+    header h1 {
+      font-size: 2.5rem;
+      margin: 0;
+    }
+
+    header p {
+      color: #aaa;
+    }
+
+    .container {
+      max-width: 1100px;
+      margin: auto;
+      padding: 40px 20px;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+
+    .card {
+      background: #1a1a1a;
+      border-radius: 12px;
+      overflow: hidden;
+      transition: transform 0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+    }
+
+   
+      .card img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  filter: brightness(0.9) contrast(1.1);
+  transition: transform 0.4s ease, filter 0.4s ease;
+}
+
+.card:hover img {
+  transform: scale(1.08);
+  filter: brightness(1) contrast(1.2);
+}
+
+      
+      
+      
+    
+
+    .card .content {
+      padding: 20px;
+    }
+
+    .badge {
+      display: inline-block;
+      background: #ff0055;
+      padding: 4px 10px;
+      border-radius: 20px;
+      font-size: 0.8rem;
+      margin-bottom: 10px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 30px;
+      color: #777;
+      font-size: 0.9rem;
+    }
+
+    /* Age Gate */
+    #ageGate {
+      position: fixed;
+      inset: 0;
+      background: rgba(0,0,0,0.95);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      z-index: 999;
+    }
+
+    .ageBox {
+      background: #1a1a1a;
+      padding: 40px;
+      border-radius: 12px;
+      text-align: center;
+      max-width: 400px;
+    }
+
+    .ageBox button {
+      margin: 10px;
+      padding: 12px 20px;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      font-size: 1rem;
+    }
+
+    .yes {
+      background: #00ff99;
+    }
+
+    .no {
+      background: #ff0055;
+      color: white;
+    }
+  </style>
+</head>
+<body>
+
+<div id="ageGate">
+  <div class="ageBox">
+    <h2>🔞 Altersprüfung</h2>
+    <p>Diese Website ist nur für Personen ab 18 Jahren.</p>
+    <button class="yes" onclick="enterSite()">Ich bin 18+</button>
+    <button class="no" onclick="leaveSite()">Unter 18</button>
+  </div>
+</div>
+
+<header>
+  <h1>Vape Zone</h1>
+  <p>Infos & Trends rund um Vapes – ab 18</p>
+</header>
+
+<div class="container">
+  <h2>Beliebte Vapes</h2>
+
+  <div class="grid">
+    <div class="card">
+      <img src="https://via.placeholder.com/400x300?text=Elfbar+Vape" alt="Elfbar Vape">
+      <div class="content">
+        <span class="badge">Elfbar</span>
+        <p>Moderne Einweg-Vapes mit vielen Geschmacksrichtungen.</p>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="https://via.placeholder.com/400x300?text=Vape+Device" alt="Vape">
+      <div class="content">
+        <span class="badge">Trend</span>
+        <p>Stylisches Design, kompakt & beliebt.</p>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="https://via.placeholder.com/400x300?text=Disposable+Vape" alt="Disposable Vape">
+      <div class="content">
+        <span class="badge">Disposable</span>
+        <p>Einfach, praktisch, ohne Nachfüllen.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<footer>
+  ⚠️ Kein Verkauf · Informationen ab 18 · Nikotin kann abhängig machen
+</footer>
+
+<script>
+  function enterSite() {
+    document.getElementById("ageGate").style.display = "none";
+  }
+
+  function leaveSite() {
+    window.location.href = "https://www.google.de";
+  }
+</script>
+
+</body>
+</html>
+<img src="https://via.placeholder.com/400x300?text=Elfbar+Vape">
+<img src="images/elfbar.jpg" alt="Elfbar Vape">
+.card {
+  box-shadow: 0 0 20px rgba(255, 0, 85, 0.15);
+}
+
+.card:hover {
+  box-shadow: 0 0 35px rgba(255, 0, 85, 0.35);
+}
